@@ -1,29 +1,3 @@
-1 de 86
-Site oficial da The Sites Services — arquivo index.html
-Caixa de entrada
-
-Encomu Evade
-Anexos
-22:51 (há 0 minuto)
-para mim
-
-Segue em anexo o index.html do site oficial da The Sites Services.
-
-É o site inteiro em um arquivo só: abre direto no navegador, sem instalar nada. Para publicar no GitHub Pages, basta subir esse arquivo com o nome index.html na raiz do repositório.
-
-O que tem nele:
-- Serviços, planos com preços, etapas do processo e dúvidas
-- Contato por TikTok, Discord e e-mail
-- Dúvida sobre hospedagem e servidor, deixando claro o que é responsabilidade do cliente
-- Painel "Personalizar" no rodapé, para mudar textos, cores, tema, contatos e planos
-- Visual de Natal: neve na tela e pisca-pisca, com botão para desligar a neve
-
-The Sites Services
-TikTok @vinlumexz00 · Discord vinlumexz00
- 1 anexo
-  •  Verificados pelo Gmail
-index.html
-100%
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
